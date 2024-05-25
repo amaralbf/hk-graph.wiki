@@ -15,5 +15,7 @@
 - add DDive as a dependency for grub #23
 - remove pogo as a dependency for grub #26
 - add tram pass as a dependency for grub #42
+- add pogo as a dependency for grubs 9 and 10
+- add wings as a dependency for grub 4
 
 
